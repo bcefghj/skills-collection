@@ -1,0 +1,34 @@
+# Generated gift plans (contain personal data)
+gifts/*/
+!gifts/example_girlfriend/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environment
+venv/
+.env/
+.venv/
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# IDE
+.idea/
+.vscode/
+*.code-workspace
+
+# Temp files
+/tmp/
+*.tmp
+*.log

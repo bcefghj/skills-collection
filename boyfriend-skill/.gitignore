@@ -1,0 +1,31 @@
+# 生成的女友档案（包含隐私数据）
+girlfriends/*/
+!girlfriends/example_xiaomei/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# 临时文件
+/tmp/
+*.tmp
+*.log

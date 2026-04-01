@@ -1,0 +1,11 @@
+# Optional: Chinese name → slug conversion
+pypinyin>=0.48.0
+
+# Optional: Word document parsing
+python-docx>=1.1.0
+
+# Optional: PowerPoint parsing
+python-pptx>=0.6.21
+
+# Optional: Better image metadata support
+# Pillow>=10.0.0

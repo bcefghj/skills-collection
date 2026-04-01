@@ -1,0 +1,74 @@
+{
+  "name": "iPhone 16 砍价免费拿",
+  "slug": "apple-iphone",
+  "created_at": "2026-03-31T00:00:00+00:00",
+  "updated_at": "2026-03-31T00:00:00+00:00",
+  "version": "v1",
+  "product": {
+    "name": "Apple iPhone 16 128GB",
+    "original_price": 5999,
+    "target_price": 0,
+    "category": "数码"
+  },
+  "activity": {
+    "duration_days": 7,
+    "max_participants": 100,
+    "new_user_ratio": 0.6,
+    "daily_cut_limit": 1
+  },
+  "algorithm": {
+    "mode": "classic",
+    "stages": [
+      {
+        "name": "兴奋期",
+        "people_ratio": 0.25,
+        "price_ratio": 0.55,
+        "min_cut": 10,
+        "random_range": [0.7, 1.3]
+      },
+      {
+        "name": "推进期",
+        "people_ratio": 0.35,
+        "price_ratio": 0.35,
+        "min_cut": 1,
+        "random_range": [0.8, 1.2]
+      },
+      {
+        "name": "冲刺期",
+        "people_ratio": 0.40,
+        "price_ratio": 0.10,
+        "min_cut": 0.01,
+        "random_range": [0.5, 1.5]
+      }
+    ],
+    "new_user_multiplier": 2.5,
+    "min_cut": 0.01,
+    "crit_enabled": true,
+    "crit_probability": 0.05,
+    "crit_multiplier": 3.0,
+    "free_enabled": false,
+    "free_probability": 0.001,
+    "guaranteed_min": null
+  },
+  "strategy": {
+    "share_text_templates": [
+      "帮我砍一刀！iPhone 16 原价 ¥5999，已经砍到 ¥{current}，就差 ¥{remaining} 了！",
+      "天！我居然有机会免费拿 iPhone 16！帮帮忙砍一刀，你也可以参加！",
+      "最后 {n} 刀就能免费拿到 iPhone 16！救救我！"
+    ],
+    "helper_rewards": [
+      {
+        "type": "coupon",
+        "value": 5,
+        "description": "¥5 无门槛优惠券"
+      }
+    ],
+    "risk_control": {
+      "same_user_per_activity": 1,
+      "daily_help_limit": 5,
+      "ip_hourly_limit": 10,
+      "device_daily_limit": 5,
+      "new_account_min_age_hours": 24
+    }
+  }
+}

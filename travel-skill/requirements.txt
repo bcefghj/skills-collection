@@ -1,0 +1,5 @@
+# Required
+requests>=2.28.0
+
+# Chinese name → slug conversion
+pypinyin>=0.48.0

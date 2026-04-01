@@ -1,0 +1,22 @@
+# Generated trip skills (user data, not committed)
+trips/*
+!trips/example_tokyo/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Temp files
+/tmp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

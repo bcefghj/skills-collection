@@ -1,0 +1,23 @@
+{
+  "name": "小美",
+  "slug": "xiaomei",
+  "created_at": "2026-03-31T17:00:00+08:00",
+  "updated_at": "2026-03-31T17:00:00+08:00",
+  "version": "v1",
+  "profile": {
+    "duration": "八年",
+    "how_met": "大学室友",
+    "current_status": "同在北京",
+    "occupation": "互联网运营",
+    "gender": "女",
+    "mbti": "ENFP",
+    "zodiac": "双子座"
+  },
+  "tags": {
+    "personality": ["社牛", "八卦王", "毒舌", "损友", "表情包大师"],
+    "relationship": ["嘴替", "八卦中转站", "深夜树洞", "恋爱军师"]
+  },
+  "impression": "嘴上毒舌心里超软，八卦小能手，社牛天花板",
+  "knowledge_sources": ["用户手动描述"],
+  "corrections_count": 0
+}

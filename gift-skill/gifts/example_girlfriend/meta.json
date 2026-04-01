@@ -1,0 +1,27 @@
+{
+  "name": "女朋友生日",
+  "slug": "example_girlfriend",
+  "created_at": "2026-03-31T10:00:00+08:00",
+  "updated_at": "2026-03-31T10:00:00+08:00",
+  "version": "v1",
+  "recipient": {
+    "nickname": "女朋友",
+    "relationship": "恋人",
+    "occasion": "生日",
+    "gender": "女",
+    "age_range": "25-30"
+  },
+  "budget": {
+    "min": 200,
+    "max": 500,
+    "currency": "CNY"
+  },
+  "tags": {
+    "interests": ["摄影", "养猫", "甜品", "追剧"],
+    "style": ["文艺", "简约", "可爱"],
+    "personality": ["处女座", "细腻", "仪式感强"]
+  },
+  "selected_gift": null,
+  "knowledge_sources": ["manual_input"],
+  "feedback_count": 0
+}

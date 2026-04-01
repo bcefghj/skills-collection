@@ -1,0 +1,23 @@
+{
+  "name": "李老师",
+  "slug": "lilaoshi",
+  "created_at": "2026-03-31T12:00:00Z",
+  "updated_at": "2026-03-31T12:00:00Z",
+  "version": "v1",
+  "mentor_type": "academic",
+  "profile": {
+    "institution": "清华大学",
+    "title": "副教授",
+    "field": "自然语言处理",
+    "relationship": "硕士研究生导师",
+    "mbti": "INTJ"
+  },
+  "tags": {
+    "teaching_style": ["苏格拉底式提问", "严格但耐心", "重思维过程"],
+    "personality": ["含蓄", "平和", "高标准"]
+  },
+  "preserve_focus": "全部",
+  "impression": "严格但耐心，苏格拉底式提问，常说'你自己想想为什么'",
+  "knowledge_sources": ["示例数据"],
+  "corrections_count": 0
+}

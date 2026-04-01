@@ -1,0 +1,18 @@
+# 生成的牛马数据（隐私保护）
+niumaa/*/knowledge/
+/tmp/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
